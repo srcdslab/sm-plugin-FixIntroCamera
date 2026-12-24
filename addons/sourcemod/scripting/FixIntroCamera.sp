@@ -28,7 +28,7 @@ public Plugin myinfo =
 	name = "FixIntroCamera",
 	author = "Rushaway",
 	description = "Fixes the CS:S intro camera facing the wrong way for a few seconds after joining",
-	version = "1.0.2",
+	version = "1.0.3",
 	url = "https://github.com/srcdslab/sm-plugin-FixIntroCamera"
 };
 
